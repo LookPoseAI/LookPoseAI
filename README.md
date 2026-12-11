@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/logo.png" alt="LookPose AI Logo" width="84" height="84" />
   <h1>LookPose AI</h1>
-  <p><strong>AI Fashion Pose &amp; Outfit Reference Studio + One-Click Chrome &amp; Edge Virtual Try-On Extension</strong></p>
+  <p><strong>AI Fashion Pose &amp; Outfit Reference Studio + One-Click Chrome, Edge &amp; Firefox Try-On Extension</strong></p>
 
   <p>
     <a href="https://github.com/LookPoseAI/lookpose-ai/blob/main/README.md">English</a> ·
@@ -15,6 +15,7 @@
     <a href="https://lookposeai.com/"><img src="https://img.shields.io/badge/Website-lookposeai.com-111827?style=for-the-badge" alt="Website" /></a>
     <a href="https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn"><img src="https://img.shields.io/badge/Chrome_Web_Store-Install_Extension-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Web Store" /></a>
     <a href="https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld"><img src="https://img.shields.io/badge/Edge_Add--ons-Install_Extension-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white" alt="Microsoft Edge Add-ons" /></a>
+    <a href="https://addons.mozilla.org/en-US/firefox/addon/lookpose-ai-fashion-try-on/"><img src="https://img.shields.io/badge/Firefox_Add--ons-Install_Extension-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Firefox Add-ons" /></a>
     <a href="https://lookposeai.github.io/lookpose-ai/"><img src="https://img.shields.io/badge/Docs_Hub-GitHub_Pages-059669?style=for-the-badge" alt="Documentation Hub" /></a>
     <a href="https://www.youtube.com/watch?v=IlGeHdSQ8R0"><img src="https://img.shields.io/badge/YouTube-Watch_Demo-DC2626?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Demo" /></a>
   </p>
@@ -27,7 +28,7 @@
 **LookPose AI** replaces prompt guesswork with a **3-slot visual reference workflow** (**Pose + Outfit + Model**) for fashion brands, e-commerce sellers, stylists, and creators — both on the web and right inside Chrome while browsing online stores.
 
 - **Web Studio** ([lookposeai.com](https://lookposeai.com/)) — Combine **445+ multi-angle line-art poses**, **240+ categorized outfits**, **100+ studio fashion models**, and **5 body types** with the latest Google Gemini, FLUX Kontext Pro, ByteDance Seedream, and OpenAI GPT Image models.
-- **Chrome & Edge Extension** ([Chrome Web Store](https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld)) — Hover to pick garments on Amazon, Temu, Pinterest, or any shopping site, crop a piece from an outfit collage, or paste (`Cmd/Ctrl+V`) into the persistent side panel for instant try-on.
+- **Chrome, Edge & Firefox Extension** ([Chrome Web Store](https://chromewebstore.google.com/detail/lookpose-ai-%E2%80%94-visual-fash/cmiknnadbojpdnokmikbogcpfleejicn) · [Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/lookpose-ai-%E2%80%94-visual-fash/gpefbeipopjcpbbilbfmabfpganjapld) · [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/lookpose-ai-fashion-try-on/)) — Hover to pick garments on Amazon, Temu, Pinterest, or any shopping site, crop a piece from an outfit collage, or paste (`Cmd/Ctrl+V`) into the persistent side panel for instant try-on.
 - **Visual AI Tools (Shared Credits)**:
   - [Photo Visual DNA Analyzer](https://lookposeai.com/visual-dna-analyzer/) — Editorial style breakdown board, 6-color HEX palette, and reverse-engineered prompt.
   - [AI Image Generator](https://lookposeai.com/ai-image-generator/) — Multi-reference free-form generation and editing with up to 16 reference images.
